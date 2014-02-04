@@ -21,16 +21,20 @@ By providing technologies that help educators and special education professional
 * Bibliographic survey; 
 ** Analysis of chosen applications for children; 
 ** Exploratory field research with children with autist in literacy age (5 to 7 years-old). This exploratory research aims to identify another interaction aspects and validade or reject the interaction aspects identified in the literature. 
+
 ### Evaluation of guidelines 
 * Online survey with User Experience professionals to identify how usable, compreehensible, flexible, affordable and suitable is each guideline. 
+
 ### Refine guidelines 
 * Adequate guidelines' content according the survey results; 
+
 ### Design and evaluation of a pilot application 
 * Design and development of a mobile application for children with autism bases on the set of guidelines proposed; 
-** Evaluate the application with the same children of the exploratory study, in order to indentify how they respond and interact with the interface.
+* Evaluate the application with the same children of the exploratory study, in order to indentify how they respond and interact with the interface.
 
 ## Budget Structure
 ### Travel 
 * Visit to institutions in the southweast of Brazil; 
+
 ### Comsumables 
 * 2 tablets for evaluation with children

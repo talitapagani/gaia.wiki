@@ -1,0 +1,1 @@
+In this page, we will publish the template of the guidelines.
